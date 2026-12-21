@@ -6,8 +6,8 @@ Run `python week0/tasks/plot.py` and look at the plot. Answer in 2–3 lines eac
 
 1. Your market maker earns the spread on every trade. So why doesn't its PnL only go up?
 
-Your answer:
+Your answer: Market price may go below which can reduce pnl
 
 2. Look at the inventory line. What does it do over time, and why could that be dangerous?
 
-Your answer:
+Your answer: Stocking too much inventory while market price is down or being in negative inventory while market price is up can reduce profits drastically
