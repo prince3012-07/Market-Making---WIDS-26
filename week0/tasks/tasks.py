@@ -72,8 +72,8 @@ def simulate_market_maker(prices, half_spread, trade_prob, seed=None):
     cash=0
     inv=0
     rng = np.random.default_rng(seed)
-    inventory = np.zeroes(len(prices))
-    pnl = np.zeroes(len(prices))
+    inventory = np.zeros(len(prices))
+    pnl = np.zeros(len(prices))
     for t in range(len(prices)):
         bid = prices[t] - half_spread
         ask = prices[t] + half_spread
@@ -87,5 +87,5 @@ def simulate_market_maker(prices, half_spread, trade_prob, seed=None):
             inv += 1
         inventory[t] = inv
         pnl[t] = cash + inv*prices[t]
-    return inventory, pnl
+    return pnl, inventory
     
