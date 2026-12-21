@@ -102,7 +102,7 @@ def returns(prices):
     Hint: prices[1:] and prices[:-1] are the array shifted by one.
     """
     # TODO
-    return (prices[1:]-prices[:-1])/(prices[:-1}
+    return (prices[1:]-prices[:-1])/(prices[:-1]
 
 
 def moving_average(prices, window):
@@ -113,7 +113,6 @@ def moving_average(prices, window):
     Hint: np.cumsum helps, or look up np.convolve. A loop is fine here if you're stuck.
     """
     # TODO
-    def moving_average(prices, window):
     sums = np.cumsum(prices)
     sums[window:] = sums[window:] - sums[:-window]
     return sums[window-1:] / window
