@@ -156,6 +156,6 @@ def max_drawdown(pnl):
     al = np.maximum.accumulate(pnl)
     max=0
     for i in range(n):
-        max=max(max,al[i]-pnl[i+1]
+        max=max(max,al[i]-pnl[i+1])
     return max
     
