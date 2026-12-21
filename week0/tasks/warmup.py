@@ -102,11 +102,9 @@ def returns(prices):
     Hint: prices[1:] and prices[:-1] are the array shifted by one.
     """
     # TODO
-<<<<<<< HEAD
-    return (prices[1:]-prices[:-1])/(prices[:-1]
-=======
+
     return (prices[1:]-prices[:-1])/(prices[:-1])
->>>>>>> f0d21d2 (My first commit)
+
 
 
 def moving_average(prices, window):
